@@ -1174,9 +1174,7 @@ header .bottomheader .container .category .categorybtn {
             height: 250px;
      }
 
-     section .container {
-        height: 250px;
-    }
+  
     section .container .swiper .btns .next {
         top: 80px;
     }
