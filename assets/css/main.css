@@ -489,7 +489,7 @@ section .container .right_swiper img{
     transition: 0.4s;
 }
 .slider_products .container .mySwiper .product .img_product img{
-    width: 100%;
+    width: 78%;
 }
 .slider_products .container .mySwiper .product:hover .img_product{
     scale: 1.1;
@@ -1064,23 +1064,23 @@ footer .cntainer .alldivs .div2 {
 
 @media ( max-width:600px) {
 footer .cntainer .alldivs .div1 .div1_1 {
-    width: 200px;
+    width: 150px;
 }
 footer .cntainer .alldivs .div1 .div1_2 {
-    width: 200px;
+    width: 150px;
 }
 footer .cntainer .alldivs .div2 .div2_1 {
-    width: 200px;
+    width: 150px;
 }
 footer .cntainer .alldivs .div2 .div2_2 {
-    width: 200px;
+    width: 150px;
 }
 header .bottomheader .container .category .categorybtn {
     display: none;
 }
 }
 
-/* @media ( max-width:450px) {
+@media ( max-width:450px) {
 
     header .container .topheader .logo{
         width: 160px;
@@ -1125,7 +1125,7 @@ header .bottomheader .container .category .categorybtn {
     section .container .swiper{
     width: 100%;
     }
-    footer .cntainer .alldivs .div1 {
+    /* footer .cntainer .alldivs .div1 {
     
     flex-wrap: wrap;
     align-items: start;
@@ -1156,7 +1156,7 @@ header .bottomheader .container .category .categorybtn {
     }
     footer .cntainer .end .right {
         width: 200px;
-    }
+    } */
     .sec2 .container .box{
     width: 99%;
     margin-bottom: 20px
@@ -1186,7 +1186,7 @@ header .bottomheader .container .category .categorybtn {
 
 
 
-} */
+}
 
 /* checkout page */ 
 
